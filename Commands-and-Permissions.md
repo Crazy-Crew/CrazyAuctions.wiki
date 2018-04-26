@@ -8,7 +8,7 @@ Command|Permission|Description
 `/ca collect`|`crazyauctions.access`|Opens up the player's collectible items list.
 `/ca listed`|`crazyauctions.access`|Opens up the player's items they are currently selling.
 `/ca reload`|`crazyauctions.admin`|Reloads all the files.
-`/ca view <player>`|`crazyauctions.veiw`|Shows the list items being sold by the searched player.
+`/ca view <player>`|`crazyauctions.view`|Shows the list items being sold by the searched player.
 `/ca sell <price> [amount]`|`crazyauctions.sell` `crazyauctions.sell.#`|Add the item currently in your hand to the selling section of the auction house.
 `/ca bid <price> [amount]`|`crazyauctions.bid` `crazyauctions.bid.#`|Add the item currently in your hand to the bidding section of the auction house.
 
