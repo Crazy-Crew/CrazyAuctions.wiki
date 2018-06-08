@@ -14,6 +14,8 @@ Command|Permission|Description
 
 Command Aliases: `/ca` `/ah` `/hdv` `/crazyauction` `/crazyauctions`
 
+Force End an auction: `crazyauctions.force-end`
+
 # Selling and Bidding:
 
 If you wish for a player to add items to the selling and or bidding section of the auction house they need these permissions.
