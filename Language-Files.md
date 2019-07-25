@@ -3,7 +3,7 @@
 * [Messages.yml](https://gist.github.com/badbones69/fa36f2f77ae2b05de242ca48f7984928)
 #### *Credit to FendiTony777 on SpigotMC.
 
-### Russian: 
+### русский: 
 * [1.8.8 Config.yml](https://gist.github.com/badbones69/f79f739f2e4088cdc149c9c2efab51c5) / [1.13+ Config.yml](https://gist.github.com/badbones69/ebc39cd3ae7c0aa4f157cf20065faac2)
 * [Messages.yml](https://gist.github.com/badbones69/8ca2734eb99b22a28b4cd608415bc0d5)
 #### *Credit to SalihBro on Discord.
