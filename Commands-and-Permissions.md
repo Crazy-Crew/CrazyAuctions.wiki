@@ -18,15 +18,15 @@ Force End an auction: `crazyauctions.force-end`
 
 # Selling and Bidding:
 
-If you wish for a player to add items to the selling and or bidding section of the auction house they need these permissions.
+If you wish for a player to add items to the selling and or bidding section of the auction house they need all of these permissions.
 
 ### Selling:
-Players need both these to put their items in the selling section.
+Players need BOTH PERMISSIONS to put their items in the selling section.
 * `crazyauctions.sell`
 * `crazyauctions.sell.#`
-
+#### *Replace the # with the max amount of items they can have in the bidding section.
 ### Bidding:
-Players need both these to put their items into the bidding section.
+Players need BOTH PERMISSIONS to put their items into the bidding section.
 * `crazyauctions.bid`
 * `crazyauctions.bid.#`
 #### *Replace the # with the max amount of items they can have in the bidding section.
