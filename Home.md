@@ -1,1 +1,1 @@
-# https://docs.crazycrew.us/crazyauctions/home
+https://docs.crazycrew.us/crazyauctions/home
