@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/crazyauctions/home
+----
+
 # Welcome to the CrazyAuctions Wiki!
 Use the sidebar to the right to find the topic you're looking for!
 
