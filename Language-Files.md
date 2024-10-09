@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/crazyauctions/home
+> The Wiki has been moved! You can now find it here: https://docs.crazycrew.us/docs/plugins/crazyauctions
 ----
 
 ### Italiano: 
